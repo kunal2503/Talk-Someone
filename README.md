@@ -43,6 +43,15 @@ A real-time chat web application built with **Node.js**, **Express**, **MongoDB*
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the Repository
-```bash
 git clone https://github.com/yourusername/talksomeone.git
 cd talksomeone
+
+### 2️⃣ Install Dependencies
+Backend
+cd backend
+npm install
+
+Frontend
+cd ../frontend
+npm install
+
