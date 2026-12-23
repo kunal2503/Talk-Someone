@@ -1,4 +1,23 @@
+<div align="center">
+
 # 💬 TalkSomeone
+### Real-time one-to-one chat application
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-111827?style=for-the-badge&logo=socketdotio&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+</div>
+
+---
+
+## ✨ Project highlights
+
+- Instant one-to-one messaging with Socket.IO.
+- Friend requests, online/offline presence and persistent conversation history.
+- JWT-based authentication and bcrypt password hashing.
+- Responsive React interface with Tailwind CSS and light/dark themes.
+
+## 📖 Technical documentation
+
 
 ![TalkSomeone Banner](https://via.placeholder.com/1000x250?text=TalkSomeone+Chat+App)  
 
